@@ -3,7 +3,7 @@
 # Copyright (c) 2021-2026 community-scripts ORG
 # Author: davalanche | Co-Author: Slaviša Arežina (tremor021)
 # License: MIT | https://github.com/community-scripts/ProxmoxVE/raw/main/LICENSE
-# Source: https://github.com/mylar3/mylar3
+# Source: https://github.com/MylarComics/mylar3
 
 source /dev/stdin <<<"$FUNCTIONS_FILE_PATH"
 color
@@ -25,7 +25,7 @@ $STD apt install -y unrar
 msg_ok "Installed Dependencies"
 
 PYTHON_VERSION="3.12" setup_uv
-fetch_and_deploy_gh_release "mylar3" "mylar3/mylar3" "tarball"
+fetch_and_deploy_gh_release "mylar3" "MylarComics/mylar3" "tarball"
 
 msg_info "Installing ${APPLICATION}"
 mkdir -p /opt/mylar3-data

@@ -3,7 +3,7 @@ source <(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxV
 # Copyright (c) 2021-2026 community-scripts ORG
 # Author: davalanche | Co-Author: Slaviša Arežina (tremor021)
 # License: MIT | https://github.com/community-scripts/ProxmoxVE/raw/main/LICENSE
-# Source: https://github.com/mylar3/mylar3
+# Source: https://github.com/MylarComics/mylar3
 
 APP="Mylar3"
 var_tags="${var_tags:-torrent;downloader;comic}"
@@ -26,8 +26,8 @@ function update_script() {
     exit
   fi
 
-  if check_for_gh_release "mylar3" "mylar3/mylar3"; then
-    fetch_and_deploy_gh_release "mylar3" "mylar3/mylar3" "tarball"
+  if check_for_gh_release "mylar3" "MylarComics/mylar3"; then
+    fetch_and_deploy_gh_release "mylar3" "MylarComics/mylar3" "tarball"
     systemctl restart mylar3
     msg_ok "Updated successfully!"
   fi
